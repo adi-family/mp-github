@@ -1,0 +1,11 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives GitHub webhook deliveries, verifies X-Hub-Signature-256 (HMAC-SHA256), emits github.<event>[.<action>] ADI events, and optionally launches an agent."
+enabled = false
+code_file = "github-webhook.ts"
+
+[extra]
+webhook_secret_env = "GITHUB_WEBHOOK_SECRET"
+agent = ""
+events = "pull_request.opened,issues.opened,workflow_run.completed"
+emit_events = "true"
