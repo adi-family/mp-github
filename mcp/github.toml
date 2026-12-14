@@ -1,0 +1,6 @@
+name = "GitHub"
+description = "GitHub's official remote MCP server — inspect repositories, review pull requests, manage issues, search code, and monitor Actions."
+
+[transport]
+kind = "http"
+url = "https://api.githubcopilot.com/mcp/"
